@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono, Inter } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
+import { SiteHeader } from "@/components/auth/site-header";
 import { themeInitScript } from "@/components/converter/theme-script";
 
 const inter = Inter({subsets:['latin'],variable:'--font-sans'});
@@ -30,6 +31,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col">
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        <SiteHeader />
         {children}
       </body>
     </html>
