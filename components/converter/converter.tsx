@@ -31,6 +31,8 @@ type Result = { title: string; author: string; markdown: string };
 type ErrorInfo = { title: string; message: string };
 
 const PRESETS = ["요약해줘", "한국어로 번역해줘", "쉽게 설명해줘"];
+const PRESET_ITEM_CLASS =
+  "bg-background aria-pressed:border-primary aria-pressed:bg-primary aria-pressed:text-primary-foreground";
 const CUSTOM = "__custom";
 const SERVICE_LABEL = { chatgpt: "ChatGPT", claude: "Claude" } as const;
 
@@ -262,11 +264,13 @@ export function Converter() {
               }}
             >
               {PRESETS.map((p) => (
-                <ToggleGroupItem key={p} value={p}>
+                <ToggleGroupItem key={p} value={p} className={PRESET_ITEM_CLASS}>
                   {p}
                 </ToggleGroupItem>
               ))}
-              <ToggleGroupItem value={CUSTOM}>직접 입력</ToggleGroupItem>
+              <ToggleGroupItem value={CUSTOM} className={PRESET_ITEM_CLASS}>
+                직접 입력
+              </ToggleGroupItem>
             </ToggleGroup>
             {selected === CUSTOM && (
               <Input
