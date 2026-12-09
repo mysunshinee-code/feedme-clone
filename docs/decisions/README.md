@@ -4,3 +4,4 @@
 
 - [ui-composition](ui-composition.md) — Read when choosing UI components, page composition, visual tokens, or custom interface boundaries.
 - [dependency-versions](dependency-versions.md) — Read when upgrading dependencies, pinning versions, or wondering why TypeScript stays on 6.x.
+- [markdown-handoff](markdown-handoff.md) — Read when changing URL-to-Markdown conversion, the ChatGPT/Claude hand-off, or how long text is passed on.
